@@ -1,0 +1,1 @@
+https://github.com/felipincruz-crypto/proyecto-talla-gemas-/blob/390bf0e3b8d96b79fd597efb632c59cd1778885f/Presentaci%C3%B3n%20Diapositivas%20Proyecto%20de%20Negocios%20Aesthetic%20Minimalista%20Marr%C3%B3n%20y%20Beige.pdf
